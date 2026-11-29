@@ -421,5 +421,83 @@
     "runx2_value": "Distinguish regional transcriptional variation from changes in cellular composition in developing craniofacial tissues.",
     "methods": "Spatially varying coefficient model, spatial transcriptomics",
     "brief_date": "2026-11-25"
+  },
+  {
+    "doi": "10.1371/journal.pgen.1008300",
+    "pmid": "32092051",
+    "title": "Aberrant cell segregation in the craniofacial primordium and the emergence of facial dysmorphology in craniofrontonasal syndrome",
+    "authors": "Niethamer et al.",
+    "journal": "PLoS Genetics",
+    "publication_year": "2020",
+    "topic": "Eph/ephrin & craniofacial patterning",
+    "stars": 5,
+    "key_finding": "EPHRIN-B1 mosaicism drives segregation in craniofacial neural crest mesenchyme and is associated with quantitative facial-shape changes.",
+    "runx2_value": "Closest reference for E12.5–E14.5 WT versus Runx2 HT midface organization. Compare maxillary/frontonasal cell territories and shape. EFNB1 mosaicism is a distinct perturbation and does not establish a RUNX2–EFNB1 causal link.",
+    "methods": "Conditional mouse genetics, neural crest lineage analysis, quantitative facial morphometrics"
+  },
+  {
+    "doi": "10.1101/gad.1963210",
+    "pmid": "20844017",
+    "title": "Ephrin-B1 forward signaling regulates craniofacial morphogenesis by controlling cell proliferation across Eph-ephrin boundaries",
+    "authors": "Bush and Soriano",
+    "journal": "Genes & Development",
+    "publication_year": "2010",
+    "topic": "Eph/ephrin & craniofacial patterning",
+    "stars": 5,
+    "key_finding": "Ephrin-B1 forward signaling regulates proliferation at Eph/ephrin interfaces during craniofacial morphogenesis.",
+    "runx2_value": "Test regional Ki67/EdU near Eph/ephrin interfaces in WT versus HT, alongside cell composition. Reduced CellChat scores alone do not establish reduced signaling per cell.",
+    "methods": "Mouse genetics, craniofacial phenotyping, proliferation and signaling assays"
+  },
+  {
+    "doi": "10.1242/dev.028605",
+    "pmid": "19201948",
+    "title": "EphA4 as an effector of Twist1 in the guidance of osteogenic precursor cells during calvarial bone growth and in craniosynostosis",
+    "authors": "Ting et al.",
+    "journal": "Development",
+    "publication_year": "2009",
+    "topic": "Eph/ephrin & craniofacial patterning",
+    "stars": 5,
+    "key_finding": "Twist1 and EphA4 genetically interact to restrict osteogenic precursor entry into the coronal suture.",
+    "runx2_value": "Framework for separating OP positioning from differentiation in Runx2 HT. Calvarial lineage boundaries require independent testing before application to midface OP/UCM interfaces.",
+    "methods": "Mouse genetics, lineage tracing, DiI precursor tracking"
+  },
+  {
+    "doi": "10.1083/jcb.201604097",
+    "pmid": "27810913",
+    "title": "Unidirectional Eph/ephrin signaling creates a cortical actomyosin differential to drive cell segregation",
+    "authors": "O'Neill et al.",
+    "journal": "Journal of Cell Biology",
+    "publication_year": "2016",
+    "topic": "Eph/ephrin & craniofacial patterning",
+    "stars": 5,
+    "key_finding": "EphB forward signaling generates a ROCK-dependent cortical actomyosin differential that drives segregation.",
+    "runx2_value": "Candidate assays include interface F-actin, phospho-myosin light chain and cell-mixing quantification. Direction and causality in Runx2 HT remain to be established.",
+    "methods": "Signaling mutants, cell sorting assays, actomyosin imaging"
+  },
+  {
+    "doi": "10.1083/jcb.202005216",
+    "pmid": null,
+    "title": "EPH/EPHRIN regulates cellular organization by actomyosin contractility effects on cell contacts",
+    "authors": "Kindberg et al.",
+    "journal": "Journal of Cell Biology",
+    "publication_year": "2021",
+    "topic": "Eph/ephrin & craniofacial patterning",
+    "stars": 5,
+    "key_finding": "EPH/EPHRIN-dependent actomyosin contractility modifies cell contacts and cellular organization.",
+    "runx2_value": "Mechanistic framework for measuring contact geometry and boundary organization in WT versus HT beyond ligand/receptor transcript abundance.",
+    "methods": "Cell contact analysis, live imaging, mechanical perturbation"
+  },
+  {
+    "doi": "10.1093/hmg/ddl052",
+    "pmid": null,
+    "title": "Cell mixing at a neural crest-mesoderm boundary and deficient ephrin-Eph signaling in the pathogenesis of craniosynostosis",
+    "authors": "Merrill et al.",
+    "journal": "Human Molecular Genetics",
+    "publication_year": "2006",
+    "topic": "Eph/ephrin & craniofacial patterning",
+    "stars": 5,
+    "key_finding": "Defective neural crest–mesoderm boundaries and altered ephrin-Eph signaling accompany craniosynostosis.",
+    "runx2_value": "Classic boundary-maintenance reference. Distinguish embryonic lineage boundaries from OP/UCM transcriptional-state interfaces in the midface.",
+    "methods": "Lineage tracing, mouse genetics, expression and human variant analysis"
   }
 ]
