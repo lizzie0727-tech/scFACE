@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 08:43 UTC",
+  "updated_at": "2026-11-30 09:50 UTC",
   "source": "https://www.facebase.org/ermrest/catalog/1/entity/isa:dataset",
   "items": [
     {
@@ -947,6 +947,15 @@
       "accession": "FB00001149"
     },
     {
+      "title": "Gene summary for Dlx2",
+      "kind": "FaceBase dataset",
+      "date": "2020-10-12",
+      "summary": "### Gene expression in the mandibular and maxillary arches\n\n_Dlx2_ is expressed in the proximal maxillary and mandibular arches at E10.5. At E12.5, it is expressed strongly expressed in the oral palatal mesenchyme and dental mesenchyme. At E14.5, _Dlx2_ is is mainly expressed in the dental papilla, with light expression in the dental follicle.\n\n![Dlx2 expression](https://www.facebase.org/hatrac/facebase/genesummaries",
+      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=1-X5R8",
+      "rid": "1-X5R8",
+      "accession": "FB00001164"
+    },
+    {
       "title": "Coronal Suture, Fgfr2+/S252W (Apert syndrome mouse model), E16.5 and E18.5",
       "kind": "FaceBase dataset",
       "date": "2020-10-09",
@@ -1790,15 +1799,6 @@
       "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=VFT",
       "rid": "VFT",
       "accession": "FB00000841"
-    },
-    {
-      "title": "Transgenic Mouse Enhancer OPT Assays - mm1166",
-      "kind": "FaceBase dataset",
-      "date": "2017-02-06",
-      "summary": "ChIP-seq, RNA-seq and transgenic assays to identify non-coding regulatory elements (enhancers) active during craniofacial development",
-      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=VXE",
-      "rid": "VXE",
-      "accession": "FB00000832"
     }
   ]
 }
