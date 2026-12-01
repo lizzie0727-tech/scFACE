@@ -499,5 +499,33 @@
     "key_finding": "Defective neural crest–mesoderm boundaries and altered ephrin-Eph signaling accompany craniosynostosis.",
     "runx2_value": "Classic boundary-maintenance reference. Distinguish embryonic lineage boundaries from OP/UCM transcriptional-state interfaces in the midface.",
     "methods": "Lineage tracing, mouse genetics, expression and human variant analysis"
+  },
+  {
+    "doi": "10.1038/s41467-025-59164-9",
+    "pmid": "40346043",
+    "title": "Self-propagating wave drives morphogenesis of skull bones in vivo",
+    "authors": "Dang et al.",
+    "journal": "Nature Communications",
+    "publication_year": "2025",
+    "topic": "Osteogenesis & Chondrogenesis",
+    "stars": 5,
+    "brief_date": "2026-12-02",
+    "key_finding": "Mechanical feedback between osteoblast differentiation and collagen-associated stiffness gradients coordinates embryonic frontal bone expansion.",
+    "runx2_value": "Framework for distinguishing osteogenic differentiation, collective tissue motion and matrix-dependent skeletal growth; midface applicability requires testing.",
+    "methods": "Ex vivo live imaging, mouse perturbations, collagen imaging, nanoindentation, biophysical modeling"
+  },
+  {
+    "doi": "10.1038/s41467-026-76557-6",
+    "pmid": "42711320",
+    "title": "Ectomesenchymal identity emerges via relief of Twist1 transcript destabilisation",
+    "authors": "Busby et al.",
+    "journal": "Nature Communications",
+    "publication_year": "2026",
+    "topic": "CNCC / mesenchyme",
+    "stars": 5,
+    "brief_date": "2026-12-02",
+    "key_finding": "Early Twist1 enhancer activity precedes transcript accumulation; conserved 3′ UTR-mediated destabilisation gates ectomesenchymal identity in space and time.",
+    "runx2_value": "Conceptual reference for distinguishing transcriptional competence, transcript abundance and developmental state transitions in cranial mesenchyme.",
+    "methods": "Comparative embryology, multiplex in situ hybridisation, enhancer and UTR reporter assays, regulatory genomics"
   }
 ]
