@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 08:50 UTC",
+  "updated_at": "2026-12-07 09:48 UTC",
   "source": "https://www.facebase.org/ermrest/catalog/1/entity/isa:dataset",
   "items": [
     {
@@ -624,6 +624,15 @@
       "accession": "FB00001220"
     },
     {
+      "title": "Osteo Imperfecta: A standardized mouse morphology dataset for MusMorph",
+      "kind": "FaceBase dataset",
+      "date": "2021-11-05",
+      "summary": "_This unpublished dataset contains processed micro-computed tomography images, dense anatomical landmarks, and segmentations (if available), all of which were generated for MusMorph. These data were derived from the Osteo Imperfecta source data._\n\nThe data are based on the [B6C3F1-Col1a2oim strain](http://www.informatics.jax.org/strain/MGI:5650881) and the [Col1a2 gene](https://www.alliancegenome.org/gene/MGI:88468),",
+      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=3-KB00",
+      "rid": "3-KB00",
+      "accession": "FB00001217"
+    },
+    {
       "title": "Single Cell Sequencing - Sagittal Suture, Wild Type (E18.5, PN10, PN28)",
       "kind": "FaceBase dataset",
       "date": "2021-10-21",
@@ -739,6 +748,15 @@
       "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=1-MCT2",
       "rid": "1-MCT2",
       "accession": "FB00001103"
+    },
+    {
+      "title": "TF-miRNA interaction pairs from E13.5 to E14.5 at maxillary processes",
+      "kind": "FaceBase dataset",
+      "date": "2021-05-13",
+      "summary": "The excel file contains three sheets, “gene-TF”, “gene-miRNA”, and “miRNA-TF”, with the interaction pairs between molecules. At least one molecule in the pair is differentially expressed from E13.5 to E14.5 at maxillary processes. \n\"gene-TF\" sheet: column1 is gene, column 2 is TF, column 3 is the regulation type between gene and TF, column 4 is regulation direction.\n\"gene-miRNA\" sheet: column1 is gene, column 2 is mi",
+      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=1-YPSW",
+      "rid": "1-YPSW",
+      "accession": "FB00001190"
     },
     {
       "title": "Ror2-mediated non-canonical Wnt signaling regulates Cdc42 and cell proliferation during root development",
@@ -1044,6 +1062,15 @@
       "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=1-TQD8",
       "rid": "1-TQD8",
       "accession": "FB00001120"
+    },
+    {
+      "title": "Normalized expression data from the anterior oral palate in E14.5 mice",
+      "kind": "FaceBase dataset",
+      "date": "2020-07-31",
+      "summary": "These are log2(1 + x) transformed TPM normalized expression values. Genes were annotated using the mm9 reference genome. The data are formatted with rows containing independent samples from the anterior oral palate and columns corresponding to individual Entrez Gene IDs.",
+      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=1-TQBJ",
+      "rid": "1-TQBJ",
+      "accession": "FB00001117"
     },
     {
       "title": "An Extended Transcriptome for the Developing Mouse Face",
@@ -1772,33 +1799,6 @@
       "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=TMJ",
       "rid": "TMJ",
       "accession": "FB00000806.2"
-    },
-    {
-      "title": "Transgenic Mouse Enhancer OPT Assays - hs1603",
-      "kind": "FaceBase dataset",
-      "date": "2017-02-06",
-      "summary": "ChIP-seq, RNA-seq and transgenic assays to identify non-coding regulatory elements (enhancers) active during craniofacial development.\n\nFollow this [link](http://enhancer.lbl.gov/cgi-bin/imagedb3.pl?form=presentation&show=1&experiment_id=1603&organism_id=1) to see associated data in the VISTA browser.",
-      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=VXC",
-      "rid": "VXC",
-      "accession": "FB00000847"
-    },
-    {
-      "title": "Transgenic Mouse Enhancer OPT Assays - mm39",
-      "kind": "FaceBase dataset",
-      "date": "2017-02-06",
-      "summary": "ChIP-seq, RNA-seq and transgenic assays to identify non-coding regulatory elements (enhancers) active during craniofacial development.\n\nFollow this [link](http://enhancer.lbl.gov/cgi-bin/imagedb3.pl?form=presentation&show=1&experiment_id=39&organism_id=2) to see associated data in the VISTA browser.",
-      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=VXM",
-      "rid": "VXM",
-      "accession": "FB00000846"
-    },
-    {
-      "title": "Transgenic Mouse Enhancer OPT Assays - mm595",
-      "kind": "FaceBase dataset",
-      "date": "2017-02-06",
-      "summary": "ChIP-seq, RNA-seq and transgenic assays to identify non-coding regulatory elements (enhancers) active during craniofacial development.\n\nFollow this [link](http://enhancer.lbl.gov/cgi-bin/imagedb3.pl?form=presentation&show=1&experiment_id=595&organism_id=2) to see associated data in the VISTA browser.",
-      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=VFT",
-      "rid": "VFT",
-      "accession": "FB00000841"
     }
   ]
 }
