@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-17 07:15 UTC",
+  "updated_at": "2026-12-18 06:32 UTC",
   "source": "https://www.facebase.org/ermrest/catalog/1/entity/isa:dataset",
   "items": [
+    {
+      "title": "The ALX transcription factors determine frontonasal identity of the neural crest-derived craniofacial mesenchyme",
+      "kind": "FaceBase dataset",
+      "date": "2026-12-17",
+      "summary": "This dataset consists of fastq files with raw data from BulkRNA sequencing. The BulkRNA sequencing were performed using sorted GFP positive cells from the nasal prominences of Alx1fl/+; Alx3+/-; Rosa26mTmG/+; Wnt1-Cre as heterozygous control, Alx1fl/+; Alx3-/-; Rosa26mTmG/+; Wnt1-Cre as an intermediate control, and Alx1fl/fl; Alx3-/-; Rosa26mTmG/+; Wnt1-Cre as a mutant mice embryos at late E10.5. These experiments we",
+      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=91-37GC",
+      "rid": "91-37GC",
+      "accession": "FB00001432"
+    },
     {
       "title": "Cranial Morphology and Severity in Craniosynostosis: The CranioRate™ Multi-Institutional Imaging and Shape-Analysis Dataset — Metopic Cohort",
       "kind": "FaceBase dataset",
@@ -1790,15 +1799,6 @@
       "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=TPP",
       "rid": "TPP",
       "accession": "FB00000869"
-    },
-    {
-      "title": "ChIP-seq of multiple histone marks and RNA-seq from e11.5 mouse face subregions",
-      "kind": "FaceBase dataset",
-      "date": "2017-03-30",
-      "summary": "ChIP-seq, RNA-seq and transgenic assays to identify non-coding regulatory elements (enhancers) active during craniofacial development",
-      "url": "https://www.facebase.org/chaise/record/#1/isa:dataset/RID=TMJ",
-      "rid": "TMJ",
-      "accession": "FB00000806.2"
     }
   ]
 }
